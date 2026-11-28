@@ -1,5 +1,9 @@
 All notable changes are documented in this file.
 
+## 26.0- 2026-11-30
+
+- New version of `octez`: (security UAU): Ushuaia2 protocol
+
 ## 25.3 - 2026-10-20
 
 - New version of `octez`: (robustness and reliability fixes): Ushuaia protocol

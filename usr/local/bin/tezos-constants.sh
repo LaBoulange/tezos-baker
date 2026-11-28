@@ -4,7 +4,7 @@
 # Version variables for octez
 ##############################
 
-OCTEZ_VERSION="25.3"
+OCTEZ_VERSION="26.0"
 
 #####################################
 # Version variables for tezos-baker
